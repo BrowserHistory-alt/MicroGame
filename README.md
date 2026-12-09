@@ -1,2 +1,2 @@
-# MicroGame
-
+# MicroGame Matthew Baylis
+The minor modification to the micro game was adding double jump into the game, the major modification was adding the count down timer and ending the game after the timer reaches 0. The biggest challenge for the modifications was to get the count down timer right, since i do not know how to code that well any tutorials would only show how to get the timer to either count up or down to zero, making the game stop was a lot harder to learn for me until i was told to call upon the scene manager. This is a project i would be coming back to work on because its useful to learn different engines and learn more about coding.
